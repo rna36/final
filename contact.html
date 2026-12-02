@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Rumsfield Dsani, IS117-001, Fall 2026 -->
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Contact | The Tactical Notebook</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- CSS only -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+		  integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">The Tactical Notebook</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="menu">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Tactics</a>
+						<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="tactics.html">Tactics Hub</a></li>
+<li><a class="dropdown-item" href="formations.html">Formations</a></li>
+<li><a class="dropdown-item" href="match-reviews.html">Match Reviews</a></li>
+						</ul>
+					</li>
+					<li class="nav-item"><a class="nav-link" href="player-roles.html">Player Roles</a></li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Philosophies</a>
+						<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="philosophies.html">Philosophies Overview</a></li>
+<li><a class="dropdown-item" href="style-profiles.html">Style Profiles</a></li>
+<li><a class="dropdown-item" href="head-to-head.html">Head-to-Head</a></li>
+						</ul>
+					</li>
+					<li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<header>
+		<div class="container">
+			<h1>Contact</h1>
+			<p>Request a breakdown, ask a question or share feedback.</p>
+		</div>
+	</header>
+	<main class="container my-4">
+		<div class="row">
+			<section class="col-lg-8">
+				<form action="#" method="post">
+					<div class="mb-3">
+						<label class="form-label" for="first">First name</label>
+						<input class="form-control" type="text" id="first" name="first" required>
+					</div>
+					<div class="mb-3">
+						<label class="form-label" for="last">Last name</label>
+						<input class="form-control" type="text" id="last" name="last" required>
+					</div>
+					<div class="mb-3">
+						<label class="form-label" for="email">Email</label>
+						<input class="form-control" type="email" id="email" name="email" required>
+					</div>
+					<div class="mb-3">
+						<label class="form-label" for="topic">Topic</label>
+						<select class="form-select" id="topic" name="topic">
+							<option>Formations</option>
+							<option>Pressing systems</option>
+							<option>Case studies</option>
+							<option>Something else</option>
+						</select>
+					</div>
+					<div class="mb-3">
+						<label class="form-label" for="message">Message</label>
+						<textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+					</div>
+					<div class="form-check mb-3">
+						<input class="form-check-input" type="checkbox" id="updates" name="updates">
+						<label class="form-check-label" for="updates">Sign me up for the newsletter</label>
+					</div>
+					<button class="btn btn-success" type="submit">Submit</button>
+				</form>
+			</section>
+			<aside class="col-lg-4">
+				<h2>Newsletter</h2>
+				<p>Tick the newsletter box to get new match reviews and breakdowns by email.</p>
+				<h2>What to include</h2>
+				<ul>
+					<li>The team, manager or role you are curious about</li>
+					<li>What you want to understand better</li>
+				</ul>
+				<p>This form is a demonstration and does not send your information anywhere.</p>
+			</aside>
+		</div>
+	</main>
+	<footer class="mt-auto">
+		<p>&copy; Copyright 2026 Rumsfield Dsani | <a href="terms.html">Terms of Use</a> | <a href="contact.html">Contact</a></p>
+		<p>Photos are used for educational purposes. Credit to the original photographers and agencies.</p>
+	</footer>
+	<!-- JavaScript Bundle with Popper -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+
+</html>
